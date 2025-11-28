@@ -132,7 +132,7 @@ class _ScannerScreenState extends State<ScannerScreen> {
                             color: Colors.grey,
                           )
                           : Image.network(
-                            'https://picsum.photos/id/400/800/600',
+                            '',
                             fit: BoxFit.cover,
                             key: ValueKey(_imagePath),
                           ),
