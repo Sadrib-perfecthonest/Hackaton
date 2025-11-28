@@ -17,9 +17,8 @@ class _ScannerScreenState extends State<ScannerScreen> {
   String _mlResult = 'A5: ফলাফল এখানে আসবে...';
   bool _isLoading = false;
 
-  final String apiKey = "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";
-  final String apiUrl =
-      "https://api-inference.huggingface.co/models/google/vit-base-patch16-224";
+  final String apiKey = "";
+  final String apiUrl = "";
 
   Future<void> _pickImage(ImageSource source) async {
     final ImagePicker picker = ImagePicker();
