@@ -16,7 +16,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   String advisory = "";
   String riskSummary = "";
   int etclHours = 0;
-  final String weatherApiKey = "";
+  final String weatherApiKey = "efd7529b3243b1f612734dc3664e89e4";
   bool _isLoading = true;
   String _apiStatus = "";
 
@@ -31,7 +31,8 @@ class _DashboardScreenState extends State<DashboardScreen> {
       double lat = 23.8103;
       double lon = 90.4125;
 
-      final url = "";
+      final url =
+          "https://api.openweathermap.org/data/2.5/forecast?lat=$lat&lon=$lon&appid=$weatherApiKey&units=metric";
 
       setState(() {
         _apiStatus = widget.isBangla ? "API কল করা হচ্ছে..." : "Calling API...";
